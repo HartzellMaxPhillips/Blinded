@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &886165283911808338
+--- !u!1 &5813814105561028049
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,46 +8,46 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 6147222668348210849}
-  - component: {fileID: 6947071261360046075}
-  - component: {fileID: 7332889463319357618}
+  - component: {fileID: 8730255289423141120}
+  - component: {fileID: 7641313756676724397}
+  - component: {fileID: 7913699393445416328}
   m_Layer: 0
-  m_Name: Wall_Window_Trim
+  m_Name: Wall_0_5x3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &6147222668348210849
+--- !u!4 &8730255289423141120
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886165283911808338}
+  m_GameObject: {fileID: 5813814105561028049}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.4708579, y: 0.4708579, z: 0.4708579}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &6947071261360046075
+--- !u!33 &7641313756676724397
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886165283911808338}
-  m_Mesh: {fileID: -5336210791742764258, guid: 12780ec959d6ec240ad79e2d6af32b25, type: 3}
---- !u!23 &7332889463319357618
+  m_GameObject: {fileID: 5813814105561028049}
+  m_Mesh: {fileID: -1932974802184412775, guid: 7fb1d0cf79d21e54ca4dad5f87170a43, type: 3}
+--- !u!23 &7913699393445416328
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 886165283911808338}
+  m_GameObject: {fileID: 5813814105561028049}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
