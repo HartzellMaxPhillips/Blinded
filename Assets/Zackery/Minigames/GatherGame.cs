@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Collections;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Events;
@@ -9,9 +10,12 @@ public class GatherGame : Minigame
 
     public StringIntDictionary goal;
     public IntData timer;
+    public int timerDuration;
     public TagsInZone tagsInZone;
-    public UnityEvent onWin, onLoose, onStartGame, onEndGame;
+    public UnityEvent onGameTick, onTimerEnd, onWin, onLoose, onStartGame, onEndGame;
 
+    private Coroutine timerRoutine;
+    private WaitForSeconds wfs = new WaitForSeconds(1f);
     private bool hasWon = false;
     private bool hasStarted = false;
     public override bool isActive { get; set; } = false;
@@ -22,6 +26,8 @@ public class GatherGame : Minigame
         hasStarted = true;
         isActive = true;
         onStartGame.Invoke();
+        timer.value = timerDuration;
+        timerRoutine = StartCoroutine(countdown());
         CheckIfWin(); // Check if all ingrediants are the before game starts
 
     }
@@ -29,6 +35,10 @@ public class GatherGame : Minigame
     public override void EndGame()
     {
         if (!isActive) return;
+        if (timerRoutine != null){
+            StopCoroutine(timerRoutine);
+        }
+        isActive = false;
         onEndGame.Invoke();
 
     }
@@ -55,6 +65,19 @@ public class GatherGame : Minigame
             Debug.Log("WIN");  
             onWin.Invoke();
         }
+
+    }
+
+    private IEnumerator countdown()
+    {
+        while (timer.value > 0)
+        {
+            timer.value -= 1;
+            onGameTick.Invoke();
+            yield return wfs;
+        }
+
+        onTimerEnd.Invoke();
 
     }
 }

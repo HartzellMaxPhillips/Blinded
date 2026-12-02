@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Call functions on Minigame Handler
 public class MinigameHandler : MonoBehaviour
 {
     
@@ -8,13 +9,18 @@ public class MinigameHandler : MonoBehaviour
     public void StartMinigame(Minigame minigame)
     {
         if (currentGame) return;
+        minigame.StartGame();
         currentGame = minigame;
-        currentGame.StartGame();
     }
 
     public void EndMinigame()
     {
-        
+        if (!currentGame) return;
+        if (currentGame.isActive)
+        {
+            currentGame.EndGame();
+        }
+        currentGame = null;
     }
 
 }

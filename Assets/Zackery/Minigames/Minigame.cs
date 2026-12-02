@@ -1,5 +1,7 @@
 using UnityEngine;
 
+
+// Call functions on Minigame Handler
 public abstract class Minigame : MonoBehaviour
 {
     public abstract void StartGame();
