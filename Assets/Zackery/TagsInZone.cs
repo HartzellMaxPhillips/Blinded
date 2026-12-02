@@ -13,7 +13,7 @@ public class TagsInZone : MonoBehaviour
 
     public List<string> allowed = new List<string>();
 
-    public Dictionary<String, int> itemCount = new Dictionary<string, int>();
+    [SerializeField] public Dictionary<String, int> itemCount = new Dictionary<string, int>();
 
     public void UpdateCount()
     {
