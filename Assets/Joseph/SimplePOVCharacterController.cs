@@ -73,6 +73,12 @@ public class SimplePOVCharacterController : MonoBehaviour
         Cursor.visible = true;
     }
     
+    public void resetRotation()
+    {
+        transform.rotation = Quaternion.Euler(0f, -90f, 0f);
+        cameraObject.transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+        pitch = 0f;
+    }
 
 
 }
