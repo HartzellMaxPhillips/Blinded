@@ -1,42 +1,46 @@
 using System.Collections.Generic;
-using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.UI;
 
 public class GatherGame : Minigame
 {
 
     public StringIntDictionary goal;
-    public IntData timer;
     public TagsInZone tagsInZone;
     public UnityEvent onWin, onLoose, onStartGame, onEndGame;
-
     private bool hasWon = false;
-    private bool hasStarted = false;
-    public override bool isActive { get; set; } = false;
+    private bool isActive = false;
 
     public override void StartGame()
     {
-        if (hasStarted) return;
-        hasStarted = true;
+        if (isActive) return;
+
         isActive = true;
+        hasWon = false;
         onStartGame.Invoke();
-        CheckIfWin(); // Check if all ingrediants are the before game starts
+
+        CheckIfWin(); // Check if all ingrediants are already there before game starts
 
     }
 
     public override void EndGame()
     {
         if (!isActive) return;
+
+        if (!hasWon)
+        {
+            onLoose.Invoke();
+        }
+
+        isActive = false;
         onEndGame.Invoke();
 
     }
 
     public void CheckIfWin()
     {
-        if (!isActive) return;
         if (!tagsInZone) return;
+        if (!isActive) return;
 
         foreach (KeyValuePair<string, int> entry in goal.dictionary)
         {
@@ -57,4 +61,5 @@ public class GatherGame : Minigame
         }
 
     }
+
 }

@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Flour
   - Cake Mix
+  - Rotten
+  - Good
   layers:
   - Default
   - TransparentFX
