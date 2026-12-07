@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="484786cd-aa6e-4caf-876a-954da788f25f" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Blinded/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Blinded/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Joseph/SimplePOVCharacterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Joseph/SimplePOVCharacterController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Nick/Vignettes(Code)/Vignette_Adjustor.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Nick/Vignettes(Code)/Vignette_Adjustor.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main Game.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main Game.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
-    </list>
+    <list default="true" id="484786cd-aa6e-4caf-876a-954da788f25f" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -94,7 +87,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795632402510</updated>
       <workItem from="1795632404559" duration="5000" />
-      <workItem from="1796661443940" duration="6515000" />
+      <workItem from="1796661443940" duration="7090000" />
     </task>
     <servers />
   </component>
