@@ -3975,6 +3975,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1166289642}
   - {fileID: 1720788571}
   - {fileID: 1781331356}
   m_Father: {fileID: 0}
@@ -5778,7 +5779,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
+  m_fontSize: 43.9
   m_fontSizeBase: 82.7
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5888,7 +5889,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Group project by \nBraedon\nZach Elmer\nJoseph Isaacson\nBrandon gomez\nAJ\nTyler\nEtc.\nname\nname\nname\nname\nname"
+  m_text: "Group project by \nBraedon\nZach Elmer\nJoseph Isaacson\nBrandon gomez\nAJ\nTyler\nBraeden Cramer\nname\nname\nname\nname\nname"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d77f0410164369b4a8e6768eef1762bc, type: 2}
   m_sharedMaterial: {fileID: -5810568929566403192, guid: d77f0410164369b4a8e6768eef1762bc, type: 2}
@@ -5915,7 +5916,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26.5
+  m_fontSize: 28.25
   m_fontSizeBase: 82.7
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6257,6 +6258,62 @@ Transform:
   - {fileID: 581907670}
   m_Father: {fileID: 829403850}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1166289641
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1166289642}
+  - component: {fileID: 1166289643}
+  m_Layer: 0
+  m_Name: Blindness Handler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1166289642
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1166289641}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 686643329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1166289643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1166289641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4672e1dcb1e254c91b0c726d5984266a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessSwitcher
+  rendererData: {fileID: 11400000, guid: f288ae1f4751b564a96ac7587541f7a2, type: 2}
+  conditions:
+  - name: Blurry Vision
+    material: {fileID: 2100000, guid: 6b54a4fb0d8d444f981018d9bd0f95c4, type: 2}
+  - name: Diabetic Retinopathy
+    material: {fileID: 2100000, guid: 07a461944d96c4d61867cd315537774c, type: 2}
+  - name: Glaucoma
+    material: {fileID: 2100000, guid: 6f5183fd139754fa4af2560e9cfa65e9, type: 2}
+  - name: Macular Degeneration
+    material: {fileID: 2100000, guid: 6a7d68c5ac86748499fec3b5494e1fd3, type: 2}
+  - name: Tunnel Vision
+    material: {fileID: 2100000, guid: e9239f083b0964b479b3e65d9da18e2a, type: 2}
 --- !u!1 &1200145261
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Blurry vision
+  m_Name: Blurry Vision
   m_Shader: {fileID: -6465566751694194690, guid: 1bd2e6bedc13e436d9bb93d9b3970613, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
