@@ -4733,6 +4733,45 @@ MonoBehaviour:
   onAwake:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1092019601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092019580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c08e07b14171ad49b8543d6794dede8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractBubble
+--- !u!54 &1092019602
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092019580}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1114753494
 GameObject:
   m_ObjectHideFlags: 0
@@ -5218,8 +5257,86 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9900eda0d6ae2d247926105032c51064, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1241681853}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9900eda0d6ae2d247926105032c51064, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1241681855}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9900eda0d6ae2d247926105032c51064, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1241681856}
   m_SourcePrefab: {fileID: 100100000, guid: 9900eda0d6ae2d247926105032c51064, type: 3}
+--- !u!1 &1241681852 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 9900eda0d6ae2d247926105032c51064, type: 3}
+  m_PrefabInstance: {fileID: 1241681851}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1241681853
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241681852}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6708945, y: 1.0484905, z: 1.6926826}
+  m_Center: {x: -0.0011249185, y: 0.27522427, z: 0.3463418}
+--- !u!114 &1241681855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241681852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a901c7732635e764c924fb8e5f8e9a51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interactable
+  onInteract:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1241681856}
+        m_TargetAssemblyTypeName: BlindnessSwitcher, Assembly-CSharp
+        m_MethodName: Apply
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Diabetic Retinopathy
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1241681856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241681852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4672e1dcb1e254c91b0c726d5984266a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessSwitcher
+  rendererData: {fileID: 11400000, guid: f288ae1f4751b564a96ac7587541f7a2, type: 2}
+  conditions:
+  - name: Diabetic Retinopathy
+    material: {fileID: 2100000, guid: 07a461944d96c4d61867cd315537774c, type: 2}
 --- !u!1 &1274380145 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 970571987731550897, guid: 94d128b819a54c441a77848d5c2be67e, type: 3}
@@ -7120,6 +7237,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5693453585302848451, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      propertyPath: m_Height
+      value: 2.0437567
+      objectReference: {fileID: 0}
+    - target: {fileID: 5693453585302848451, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      propertyPath: m_Radius
+      value: 1.0218784
+      objectReference: {fileID: 0}
+    - target: {fileID: 5693453585302848451, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      propertyPath: m_Center.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5693453585302848451, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6698159080614730996, guid: ecc974dd87346b04c814c0975076a174, type: 3}
       propertyPath: doGravity
       value: 1
@@ -7148,6 +7281,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8412424696477349341, guid: ecc974dd87346b04c814c0975076a174, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1092019595}
+    - targetCorrespondingSourceObject: {fileID: 8412424696477349341, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1092019601}
+    - targetCorrespondingSourceObject: {fileID: 8412424696477349341, guid: ecc974dd87346b04c814c0975076a174, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1092019602}
   m_SourcePrefab: {fileID: 100100000, guid: ecc974dd87346b04c814c0975076a174, type: 3}
 --- !u!1 &1634066944 stripped
 GameObject:
