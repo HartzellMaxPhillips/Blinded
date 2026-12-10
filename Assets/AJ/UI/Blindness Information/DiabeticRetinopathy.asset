@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0211dbab4b72ab9459ab7b111059de7f, type: 3}
+  m_Name: DiabeticRetinopathy
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
+  blindnessName: Diabetic Retinopath
+  description: 'Eye condition caused by damage to the small blood vessels in the retina due to diabetes. The blood vessels can become blocked, leak fluid, or bleed. As the condition progresses, abnormal blood vessels may grow, causing further damage and may lead to permanent vision loss. '
+  prevalence: 'Anyone with type 1, type 2, or gestational diabetes can develop diabetic retinopathy. More than half of people with diabetes will develop some form of diabetic retinopathy over time. '
+  symptoms: Blurry or fluctuating vision, difficulty reading or seeing distant objects, dark spot/floating shapes/ or streaks that resemble cobwebs, areas of missing or distorted vision.
+  treatments: Managing blood sugar, blood pressure, and cholesterol can help prevent or slow progression. Anti-VEGF injects can reduce abnormal blood vessel growth and help treat swelling, Vitrectomy surgery when significant bleeding or scarring occur
+  additionalInfo: 'Can develop without noticeable symptoms, making regular eye examinations important. Can result in other eye conditions including diabetic macular edema, retinal detachment, and a type of glaucoma.  '

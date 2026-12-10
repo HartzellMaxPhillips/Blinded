@@ -9,6 +9,7 @@ public class SimplePOVCharacterController : MonoBehaviour
     public bool doGravity = false;
     public float gravity = -9.8f;
     public GameObject cameraObject;
+    public bool controlsEnabled = true;
 
     private CharacterController characterController;
     float mousex;
@@ -25,6 +26,10 @@ public class SimplePOVCharacterController : MonoBehaviour
 
     void Update()
     {
+        if (!controlsEnabled)
+        {
+            return;
+        }
         getInput();
         moveFromInput();
         rotateFromInput();
@@ -80,5 +85,17 @@ public class SimplePOVCharacterController : MonoBehaviour
         pitch = 0f;
     }
 
+    public void SetControlsEnabled(bool enabled)
+    {
+        controlsEnabled = enabled;
 
+        if (enabled)
+        {
+            lockMouse();
+        }
+        else
+        {
+            unlockMouse();
+        }
+    }
 }

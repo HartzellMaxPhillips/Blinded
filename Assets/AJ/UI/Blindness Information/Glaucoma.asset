@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0211dbab4b72ab9459ab7b111059de7f, type: 3}
+  m_Name: Glaucoma
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
+  blindnessName: Glaucoma
+  description: Glaucoma is a group of eye diseases that damage the optic nerve. It is often associated with increased pressure inside the eye, although glaucoma can also occur with normal eye pressure. Can cause permanenet vision loss.
+  prevalence: Approximately 3 million Americans have glaucoma. It is one of the leading causes of blindess worldwide. About half of people with glaucoma do not know they have it because early symptoms are often absent. Open-angle glaucoma is the most common form in the United States.
+  symptoms: 'Gradual loss of peripheral (side) vision. Difficulty noticing objects outside the central field of vision. Blind spots that become larger over time. Advanced stages can result in tunnel vision or complete blindess. Acute angle-closure glaucoma can cause eye pain, redness, nausea, and blurry vision. '
+  treatments: 'Treatment can clow or stop additional damage, but cannot restore lost vision. Prescription eye drops to lower eye pressure, laser procedures can improve fluid drainage from the eye, Surgery if medications and laser treament are insufficient. '
+  additionalInfo: 'Can affect one or both eyes, peripheral vision is commonly affected before central vision, early stages can progress without symptoms making regular eye examinations important. '
