@@ -1,8 +1,9 @@
-/*using UnityEngine;
-using UnityEngine.Rendering.PostProcessing;
+using UnityEngine;
+//using UnityEngine.Rendering.PostProcessing;
 
 public class Vignette_Adjustor : MonoBehaviour
 {
+    /*
     public Texture2D mask;
     private PostProcessVolume volume;
     private PostProcessProfile profile;
@@ -20,4 +21,5 @@ public class Vignette_Adjustor : MonoBehaviour
             vignette.opacity.value = value;
         mask = newMask;
     }
-}*/
+ */
+}

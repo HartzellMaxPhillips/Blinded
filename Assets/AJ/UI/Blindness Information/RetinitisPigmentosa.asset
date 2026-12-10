@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0211dbab4b72ab9459ab7b111059de7f, type: 3}
+  m_Name: RetinitisPigmentosa
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
+  blindnessName: Retinitis Pigmentosa
+  description: 'Group of inherited eye diseases that cause the light-sensitive cells in the retina to gradually deteriorate. This condition commonly affects the cells responsible for night and peripheral vision first. '
+  prevalence: 'Approximately 1 in 3,500 to 1 in 4,000 people in the United States and Europe are affected. It is one of the most common inherited retinal diseases. Symptoms often begin during childhood or adolescence. '
+  symptoms: 'Difficulty seeing in dim lighting or at night, gradual loss of peripheral vision, difficulty adjusting when moving between bright and dark environments, tunnel vision, sensitivity to bright light, reduced color vision. '
+  treatments: There is no general treament or cure for retinitis pigmentosa. Low-vision aids and assistive technology can help people make better use of their remaining vision.
+  additionalInfo: 'Primarily caused by genetic changes affecting the retina. Different genetic mutations can cause different patterns and rates of progression. '
