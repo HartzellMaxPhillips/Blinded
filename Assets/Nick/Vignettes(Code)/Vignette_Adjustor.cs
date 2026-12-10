@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.Rendering.PostProcessing;
 
 public class Vignette_Adjustor : MonoBehaviour
@@ -20,4 +20,4 @@ public class Vignette_Adjustor : MonoBehaviour
             vignette.opacity.value = value;
         mask = newMask;
     }
-}
+}*/
