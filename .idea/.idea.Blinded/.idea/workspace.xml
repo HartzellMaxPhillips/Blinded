@@ -4,7 +4,136 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="484786cd-aa6e-4caf-876a-954da788f25f" name="Changes" comment="" />
+    <list default="true" id="484786cd-aa6e-4caf-876a-954da788f25f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Blinded/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Blinded/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AJ/Scripts/GlassFilling.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AJ/Scripts/GlassFilling.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AJ/Scripts/MouseHandController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AJ/Scripts/MouseHandController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Joseph/Game Assets Kit - Joseph/Fonts/Fredericka_the_Great/FrederickatheGreat-Regular SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Joseph/Game Assets Kit - Joseph/Fonts/Fredericka_the_Great/FrederickatheGreat-Regular SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Appliances.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Appliances/Kitchen_Stove.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Appliances/Kitchen_Stove.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Appliances/Microwave.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Appliances/Microwave.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter_1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter_1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter_2.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Counter_2.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Kitchen_sink.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Counters/Kitchen_sink.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Door.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Door.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Apple.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Apple.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Carrot.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Carrot.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Cucumber.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Cucumber.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/PepperShaker.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/PepperShaker.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/SaltShaker.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/SaltShaker.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Tomato.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Food/Tomato.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Bowl.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Bowl.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Bread_Knife.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Bread_Knife.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Chefs_Knife.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Chefs_Knife.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cleaver.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cleaver.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cup.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cup.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cutting_Board.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Cutting_Board.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/FryingPan.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/FryingPan.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Ladle.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Ladle.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup2.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup2.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup4.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Measuring_Cup4.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Pastery_Cutter.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Pastery_Cutter.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Pitcher.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Pitcher.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Plate.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Plate.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Spatula.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Spatula.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Wisk.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Wisk.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Wooden_Spoon.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Kitchenware/Wooden_Spoon.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Lamp.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Lamp.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Recipe_Book.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Recipe_Book.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Stool.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Stool.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Trash_Bin_Kitchen.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Trash_Bin_Kitchen.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_0_5x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_0_5x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_0_5x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_0_5x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_1x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_1x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_1x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_1x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_2x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_2x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_2x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_2x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Door.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Door.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Door_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Door_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_0_5x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_0_5x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_0_5x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_0_5x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_1x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_1x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_1x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_1x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_2x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_2x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_2x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Inside_Corner_2x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_0_5x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_0_5x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_0_5x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_0_5x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_1x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_1x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_1x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_1x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_2x3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_2x3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_2x3_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Outside_Corner_2x3_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Window.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Window.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Window_Trim.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Walls/Wall_Window_Trim.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Window_Pane.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/PropPrefabs/Window_Pane.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main Game.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main Game.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,18 +157,18 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe" />
@@ -88,6 +217,7 @@
       <updated>1795632402510</updated>
       <workItem from="1795632404559" duration="5000" />
       <workItem from="1796661443940" duration="7090000" />
+      <workItem from="1796878265238" duration="1673000" />
     </task>
     <servers />
   </component>
