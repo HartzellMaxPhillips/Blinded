@@ -39,7 +39,7 @@ public class PlayerInteractBubble : MonoBehaviour
             return;
         }
 
-        Vector3 origin = (transform.position + transform.forward * 0.5f) + Vector3.up;
+        Vector3 origin = (transform.position + transform.forward * 0.5f) + Vector3.up + (Vector3.forward * 0.2f);
         Vector3 targetPos = currentTarget.transform.position;
         Vector3 dir = (targetPos - origin).normalized;
 
