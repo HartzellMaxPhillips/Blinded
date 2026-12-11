@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
   blindnessName: Macular Degeneration
   description: A condition that affects the macula, the central part of the retina responsible for detailed central vision.
-  prevalence: 
+  prevalence: 'Approximately 196 million people worldwide have Macular Degeneration. '
   symptoms: Blurred central vision, Difficulty recognizing faces, Straight lines may appear distorted, Difficulty reading.
   treatments: Some forms can be treated with anti-VEGF injections. Other management approaches include low-vision aids and rehabilitation.
   additionalInfo: 

@@ -12,7 +12,7 @@ public class MouseHandController : MonoBehaviour
     public float handSpeed = 20f;
 
     [Header("Collision")]
-    public float hardHitThreshold = 2.5f;
+    public float hardHitThreshold = 8f;
 
     [Header("Pickup")]
     public Transform holdPosition;
@@ -22,6 +22,12 @@ public class MouseHandController : MonoBehaviour
     public GlassFilling glassFilling;
     public string pitcherTag = "Pitcher";
     public float pouringDistance = 0.5f;
+    
+    [Header("Audio")]
+    public AudioSource interactionAudio;
+
+    public AudioClip pickupSound;
+    public AudioClip dropSound;
 
     private bool isHoldingPitcher = false;
 
@@ -65,6 +71,11 @@ public class MouseHandController : MonoBehaviour
             if (heldObject == null && touchingObject != null)
             {
                 PickUpObject(touchingObject);
+                
+                if (interactionAudio != null && pickupSound != null)
+                {
+                    interactionAudio.PlayOneShot(pickupSound);
+                }
             }
         }
 
@@ -74,6 +85,11 @@ public class MouseHandController : MonoBehaviour
             if (heldObject != null)
             {
                 DropObject();
+                
+                if (interactionAudio != null && dropSound != null)
+                {
+                    interactionAudio.PlayOneShot(dropSound);
+                }
             }
         }
         
