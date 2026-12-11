@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0211dbab4b72ab9459ab7b111059de7f, type: 3}
+  m_Name: Hemianopia
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
+  blindnessName: Hemianopia
+  description: 'Type of visual field loss in which a person loses half of their field of vision. In the most common form, homonymous hemianopia, the same half of the visual field is missing from both eyes. Usually a result of damage to the brain''s visual pathways, often following a stroke or brain injury. '
+  prevalence: 'Hemianopia is generally a consequence of another condition or injury rather than an independant eye disease. Stroke is a major cause of homonymous hemianopia in adults, occuring in approximately one-third of stroke survivors. '
+  symptoms: 'Loss of the left or right half of vision in both eyes, difficulty noticing objects from the affected side, difficulty navigating unfamiliar environments, dizziness, disorientation, and coordination difficulties. '
+  treatments: 'Treatment depends on the underlying cause. Visual scanning training teaches patients to turn their eyes/head toward the missing portion of their visual field, occupational therapy and vision rehabilition can help people adapt to everyday activities, specialized prism glasses can help bring objects fromt eh affected side into the visible field. '
+  additionalInfo: Hemianopia is a neurological visual impairment, not damage to the eyes themselves. The affected side depends on where the brain's visual pathways are damaged.

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0211dbab4b72ab9459ab7b111059de7f, type: 3}
+  m_Name: CompleteBlindess
+  m_EditorClassIdentifier: Assembly-CSharp::BlindnessInfo
+  blindnessName: Total Blindness / No Light Perception (NLP)
+  description: The complete inability to see anything, including detecting light or shapes.
+  prevalence: Approximately 85% of all individuals with eye disorders have some remaining sight, with 15% being totally blind.
+  symptoms: Total lack of sight, inability to detect light
+  treatments: Whether vision can be restored depends on the underlying cause and how much damage has happened to the eye or optic nerve, but there is no reliable treatment for total blindness.
+  additionalInfo: 
